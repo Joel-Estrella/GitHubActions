@@ -1,6 +1,6 @@
 name: Saludo
 
-# 4. Se dispara automáticamente en cada push a main
+# Se dispara automáticamente en cada push a main
 on:
   push:
     branches:
@@ -8,14 +8,14 @@ on:
 
 jobs:
   saludar-al-usuario:
-¡    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
     steps:
-¡      - name: Checkout del repositorio
+      - name: Checkout del repositorio
         uses: actions/checkout@v4
 
-¡      - name: Saludar al usuario
+      - name: Saludar al usuario
         run: echo "¡Hola, ${{ github.actor }}! Gracias por hacer push."
 
-¡      - name: Listar archivos del repositorio
+      - name: Listar archivos del repositorio
         run: ls -la
